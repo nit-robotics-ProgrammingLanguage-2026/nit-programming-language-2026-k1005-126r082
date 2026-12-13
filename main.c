@@ -43,7 +43,7 @@ int main(void)
         }
     }
 
-    printf("%d,%d", total, largest_id);
+   printf("total=%d max_id=%d", total, largest_id);
 
     return 0;
 }
